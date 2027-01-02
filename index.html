@@ -28,6 +28,7 @@
       scroll-behavior: smooth;
       scroll-padding-top: 72px;
       -webkit-text-size-adjust: 100%;
+      background: #000000;
     }
 
     html, body {
@@ -35,7 +36,8 @@
       padding: 0;
       width: 100%;
       overflow-x: clip;
-      background: #ffffff;
+      overscroll-behavior-y: none;
+      background: #000000;
       color: #000000;
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
       font-size: 16px;
@@ -907,8 +909,8 @@
 
   </main>
 
-  <!-- SOLID BLACK FOOTER WITH FULL-WIDTH IMAGE AT THE VERY BOTTOM -->
-  <footer class="bg-black text-white">
+  <!-- FOOTER: TOP BLACK, BOTTOM BLUE GRADIENT -->
+  <footer class="text-white" style="background: linear-gradient(180deg, #000000 0%, #000000 35%, #2d85f3 100%);">
     <div class="reveal max-w-[1200px] mx-auto py-10 sm:py-14 px-5 sm:px-6">
       <div class="flex flex-col md:flex-row justify-between gap-6 sm:gap-8 pb-7 sm:pb-10 border-b border-white/10">
         <div>
@@ -931,11 +933,12 @@
       </div>
     </div>
 
-    <!-- Full-Width Image Strip Inside Footer (at the very bottom, black background, rounded) -->
-    <div class="reveal w-full bg-black leading-none overflow-hidden">
+    <!-- Full-Width Image Strip Inside Footer (at the very bottom, rounded) -->
+    <div class="reveal w-full leading-none overflow-hidden">
       <img
         src="fp.png"
         alt="Dev Rohit"
+        decoding="async"
         class="w-full h-auto max-h-[620px] object-contain mx-auto block rounded-t-2xl sm:rounded-t-3xl brightness-95"
       >
     </div>
